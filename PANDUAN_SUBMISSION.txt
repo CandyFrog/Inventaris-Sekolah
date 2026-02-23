@@ -1,0 +1,34 @@
+# Panduan Pengumpulan Tugas
+
+Halo Bang! Berikut langkah-langkah buat ngumpulin tugasnya biar aman:
+
+## 1. Lengkapi Dokumentasi
+File dokumentasi udah gw buatin di folder project ini dengan nama **`Laporan_Project.md`**.
+- Buka file tersebut.
+- Ambil screenshot halaman website lu (Login, Register, Dashboard, dll).
+- Tempel screenshot-nya di bagian yang udah gw kasih tanda **[TEMPEL SCREENSHOT ...]**.
+- Save file-nya jadi PDF biar rapi, atau biarin Word/Markdown kalau dibolehin.
+
+## 2. Export Database
+Karena gw ga bisa akses database lu langsung buat di-export, lu harus manual dikit ya bang:
+- Buka **phpMyAdmin** (biasanya di `http://localhost/phpmyadmin`).
+- Pilih database **`db_inventaris_sekolah`**.
+- Klik tab **Export**.
+- Klik **Go** / **Export**.
+- Simpan file `.sql` nya (misal: `db_inventaris_sekolah.sql`) ke dalam folder project ini.
+
+## 3. Zip Folder Project
+Sesuai instruksi guru:
+- Pastikan di dalam folder project udah ada:
+    - Source Code project ini.
+    - File Database (`.sql`).
+    - File Dokumentasi (`Laporan_Project.md` / PDF).
+- **PENTING**: Biar file zip-nya gak gede banget, **HAPUS** dulu folder `node_modules` dan `vendor`. (Nanti guru/dosen tinggal `composer install` & `npm install` kalau mau jalanin).
+    - Kalau ragu, yaudah zip aja semuanya tapi bakal gede (>50MB).
+- Klik kanan folder `inventaris-sekolah` -> **Send to** -> **Compressed (zipped) folder**.
+- Rename file zip-nya sesuai nama lu (misal: `Nama_Kelas_Inventaris.zip`).
+
+## 4. Upload
+- Upload deh ke link GForm yang dikasih.
+
+Semangat bang! 🚀
